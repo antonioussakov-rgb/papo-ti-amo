@@ -1,0 +1,166 @@
+# ============================================================
+#  Configuration de l'admin — Papo Ti Amo
+# ============================================================
+backend:
+  name: github
+  repo: antonioussakov-rgb/papo-ti-amo
+  branch: main
+
+# Dossier ou sont enregistrees les photos (upload via l'admin)
+media_folder: "images/photos"
+public_folder: "/images/photos"
+
+locale: fr
+
+collections:
+  - name: "carte"
+    label: "🍕  La carte"
+    files:
+      - name: "plats"
+        label: "Focaccias, plats, desserts"
+        file: "content/carte.json"
+        fields:
+          - { label: "Petite phrase sous le titre", name: "note", widget: "string", required: false }
+          - label: "Les focaccias"
+            name: "focaccias"
+            widget: "list"
+            label_singular: "une focaccia"
+            summary: "{{fields.nom}} — {{fields.prix}}"
+            fields: &plat
+              - { label: "Nom", name: "nom", widget: "string" }
+              - { label: "Description (facultatif)", name: "description", widget: "text", required: false }
+              - { label: "Badge (facultatif)", name: "badge", widget: "string", required: false, hint: "Ex : Signature, Végétarienne, Nouveau. Laisser vide si aucun." }
+              - { label: "Prix (facultatif)", name: "prix", widget: "string", required: false, hint: "Ex : 12 €. Laisser vide pour ne pas afficher de prix." }
+          - { label: "Arancini — présentation", name: "arancini_intro", widget: "text" }
+          - label: "Arancini — les parfums"
+            name: "arancini"
+            widget: "list"
+            label_singular: "un parfum"
+            field: { label: "Parfum", name: "parfum", widget: "string" }
+          - label: "Les plats"
+            name: "plats"
+            widget: "list"
+            label_singular: "un plat"
+            summary: "{{fields.nom}} — {{fields.prix}}"
+            fields: *plat
+          - label: "Dolci (desserts)"
+            name: "desserts"
+            widget: "list"
+            label_singular: "un dessert"
+            summary: "{{fields.nom}} — {{fields.prix}}"
+            fields: *plat
+          - label: "L'épicerie"
+            name: "epicerie"
+            widget: "list"
+            label_singular: "un produit"
+            summary: "{{fields.nom}}"
+            fields: *plat
+
+  - name: "photos"
+    label: "📷  Photos"
+    files:
+      - name: "photos"
+        label: "Toutes les photos du site"
+        file: "content/photos.json"
+        fields:
+          - label: "Galerie « Un avant-goût »"
+            name: "galerie"
+            widget: "list"
+            label_singular: "une photo"
+            summary: "{{fields.description}}"
+            fields:
+              - { label: "Photo", name: "image", widget: "image" }
+              - { label: "Description (pour Google)", name: "description", widget: "string", required: false }
+          - { label: "Présentation — grande photo", name: "intro_grande", widget: "image" }
+          - { label: "Présentation — petite photo", name: "intro_petite", widget: "image" }
+          - { label: "Nos box — photo 1", name: "box_1", widget: "image" }
+          - { label: "Nos box — photo 2", name: "box_2", widget: "image" }
+          - { label: "La carte — onglet Focaccias", name: "carte_focaccias", widget: "image" }
+          - { label: "La carte — onglet Traiteur & Dolci", name: "carte_traiteur", widget: "image" }
+          - { label: "La maison (équipe)", name: "maison", widget: "image" }
+          - { label: "Notre cuisine — photo de gauche", name: "cuisine_gauche", widget: "image" }
+          - { label: "Notre cuisine — photo de droite", name: "cuisine_droite", widget: "image" }
+          - { label: "Grand bandeau avec la citation", name: "bandeau", widget: "image" }
+          - { label: "Photo du menu", name: "menu", widget: "image" }
+
+  - name: "infos"
+    label: "📍  Infos & horaires"
+    files:
+      - name: "reglages"
+        label: "Adresse, horaires, réseaux"
+        file: "content/reglages.json"
+        fields:
+          - { label: "Rue", name: "rue", widget: "string" }
+          - { label: "Code postal et ville", name: "ville", widget: "string" }
+          - label: "Horaires (bas de page)"
+            name: "horaires"
+            widget: "list"
+            label_singular: "un jour"
+            summary: "{{fields.jour}} : {{fields.heures}}"
+            fields:
+              - { label: "Jour", name: "jour", widget: "string" }
+              - { label: "Heures", name: "heures", widget: "string", hint: "Ex : 10:30–14 · 17–19, ou Fermé" }
+          - { label: "Horaires en résumé (dans le menu)", name: "horaires_courts", widget: "text", hint: "Un retour à la ligne = une nouvelle ligne sur le site." }
+          - { label: "Lien Instagram", name: "instagram", widget: "string", hint: "Adresse complète, avec https://" }
+          - { label: "Lien Facebook", name: "facebook", widget: "string", hint: "Adresse complète, avec https://" }
+
+  - name: "accueil"
+    label: "🏠  Titre & accroche"
+    files:
+      - name: "accueil"
+        label: "Haut de la page"
+        file: "content/accueil.json"
+        fields:
+          - { label: "Petite ligne au-dessus du titre", name: "surtitre", widget: "string" }
+          - { label: "Grand titre", name: "titre", widget: "string", hint: "Une étoile ( * ) collée avant et après un mot le met en italique doré." }
+          - { label: "Phrase sous le titre", name: "sous_titre", widget: "text" }
+          - { label: "Prix moyen (pastille)", name: "prix_moyen", widget: "string" }
+
+  - name: "textes"
+    label: "✍️  Textes du site"
+    files:
+      - name: "textes"
+        label: "Présentation, box, maison, cuisine, traiteur"
+        file: "content/textes.json"
+        fields:
+          - { label: "Présentation — petite ligne", name: "intro_surtitre", widget: "string" }
+          - { label: "Présentation — titre", name: "intro_titre", widget: "string" }
+          - { label: "Présentation — texte", name: "intro_texte", widget: "text", hint: "Une ligne vide = un nouveau paragraphe. Deux étoiles collées avant et après un mot le mettent en gras." }
+          - { label: "Nos box — titre", name: "box_titre", widget: "string" }
+          - { label: "Nos box — texte", name: "box_texte", widget: "text" }
+          - { label: "Nos box — phrase de fin", name: "box_signature", widget: "text" }
+          - { label: "Galerie — titre", name: "galerie_titre", widget: "string" }
+          - { label: "La maison — titre", name: "maison_titre", widget: "string" }
+          - { label: "La maison — texte", name: "maison_texte", widget: "text", hint: "Une ligne vide = un nouveau paragraphe." }
+          - { label: "Notre cuisine — titre", name: "cuisine_titre", widget: "text", hint: "Une étoile ( * ) collée avant et après un mot le met en italique." }
+          - { label: "Notre cuisine — accroche", name: "cuisine_accroche", widget: "string" }
+          - { label: "Notre cuisine — texte", name: "cuisine_texte", widget: "text", hint: "Une ligne vide = un nouveau paragraphe. Deux étoiles collées avant et après un mot le mettent en gras." }
+          - { label: "Citation du grand bandeau", name: "citation", widget: "text" }
+          - { label: "Traiteur — titre", name: "traiteur_titre", widget: "string" }
+          - { label: "Traiteur — accroche", name: "traiteur_accroche", widget: "text" }
+          - { label: "Traiteur — texte", name: "traiteur_texte", widget: "text" }
+          - label: "Traiteur — la liste"
+            name: "traiteur_liste"
+            widget: "list"
+            label_singular: "une ligne"
+            field: { label: "Ligne", name: "ligne", widget: "string" }
+          - { label: "Traiteur — texte de fin", name: "traiteur_fin", widget: "text" }
+          - { label: "Traiteur — citation", name: "traiteur_citation", widget: "text" }
+
+  - name: "avis"
+    label: "⭐  Avis clients"
+    files:
+      - name: "avis"
+        label: "Note et avis affichés"
+        file: "content/avis.json"
+        fields:
+          - { label: "Note Google", name: "note", widget: "string" }
+          - { label: "Nombre d'avis Google", name: "nombre", widget: "string" }
+          - label: "Avis affichés"
+            name: "liste"
+            widget: "list"
+            label_singular: "un avis"
+            summary: "{{fields.auteur}}"
+            fields:
+              - { label: "Avis", name: "texte", widget: "text", hint: "Sans guillemets, ils s'ajoutent tout seuls." }
+              - { label: "Prénom", name: "auteur", widget: "string" }
