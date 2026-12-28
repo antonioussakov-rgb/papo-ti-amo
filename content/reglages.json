@@ -1,0 +1,37 @@
+{
+  "rue": "10 rue des Sablons",
+  "ville": "77300 Fontainebleau",
+  "horaires_courts": "Mar – Sam\n10h30–14h · 17h–19h",
+  "horaires": [
+    {
+      "jour": "Lundi",
+      "heures": "Fermé"
+    },
+    {
+      "jour": "Mardi",
+      "heures": "10:30–14 · 17–19"
+    },
+    {
+      "jour": "Mercredi",
+      "heures": "10:30–14 · 17–19"
+    },
+    {
+      "jour": "Jeudi",
+      "heures": "10:30–14 · 17–19"
+    },
+    {
+      "jour": "Vendredi",
+      "heures": "10:30–14 · 17–19"
+    },
+    {
+      "jour": "Samedi",
+      "heures": "10:30–14 · 17–19"
+    },
+    {
+      "jour": "Dimanche",
+      "heures": "Fermé"
+    }
+  ],
+  "instagram": "https://www.instagram.com/papotiamo.fontainebleau/",
+  "facebook": "https://www.facebook.com/profile.php?id=61576222583173"
+}
