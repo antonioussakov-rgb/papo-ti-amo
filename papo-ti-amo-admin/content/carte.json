@@ -1,0 +1,128 @@
+{
+  "note": "La carte évolue au fil des saisons.",
+  "focaccias": [
+    {
+      "nom": "Paposcia",
+      "description": "Porchetta, scamorza fumée, oignons confits, crème d'ail",
+      "badge": "Signature",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Rosetta",
+      "description": "Pesto de pistache, mortadelle pistache, mozzarella fior di latte, éclats de pistaches",
+      "badge": "",
+      "prix": "13 €"
+    },
+    {
+      "nom": "Gabriele",
+      "description": "Pesto de tomates, jambon cru italien, burrata, roquette",
+      "badge": "",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Lino",
+      "description": "Pesto de basilic frais, jambon blanc italien, mozzarella fior di latte, roquette",
+      "badge": "",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Gigi",
+      "description": "Pesto de basilic frais, jambon cru italien, tomates mi-séchées, stracciatella, roquette",
+      "badge": "",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Simonetta",
+      "description": "Aubergines gratinées, sauce tomate, scamorza fumée, basilic, copeaux de parmesan",
+      "badge": "Végétarienne",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Leone",
+      "description": "Pastrami de bœuf, oignons caramélisés, cheddar, moutarde au miel et roquette",
+      "badge": "",
+      "prix": ""
+    },
+    {
+      "nom": "Guiseppe",
+      "description": "Crème Ricotta à la truffe, copa, stracciatella, roquette",
+      "badge": "",
+      "prix": ""
+    }
+  ],
+  "plats": [
+    {
+      "nom": "Lasagnes",
+      "description": "",
+      "badge": "Signature",
+      "prix": "13 €"
+    },
+    {
+      "nom": "Acqua pazza",
+      "description": "Poisson mijoté à la tomate, façon sicilienne",
+      "badge": "",
+      "prix": "15 €"
+    },
+    {
+      "nom": "Pâtes du jour",
+      "description": "Selon l'arrivage — demandez-nous",
+      "badge": "",
+      "prix": "12 €"
+    },
+    {
+      "nom": "Plateaux traiteur",
+      "description": "Sur commande, pour vos réceptions",
+      "badge": "",
+      "prix": "sur devis"
+    }
+  ],
+  "desserts": [
+    {
+      "nom": "Cannoli siciliens",
+      "description": "Ricotta & pistache ou chocolat",
+      "badge": "",
+      "prix": "4 €"
+    },
+    {
+      "nom": "Maritozzi",
+      "description": "Brioche romaine à la crème fouettée",
+      "badge": "",
+      "prix": "5 €"
+    },
+    {
+      "nom": "Sfogliatelle",
+      "description": "",
+      "badge": "",
+      "prix": "4 €"
+    },
+    {
+      "nom": "Tiramisù",
+      "description": "",
+      "badge": "",
+      "prix": "5 €"
+    }
+  ],
+  "epicerie": [
+    {
+      "nom": "Pâtes artisanales, huiles d'olive, sauces",
+      "description": "Sélection de producteurs italiens",
+      "badge": "",
+      "prix": ""
+    },
+    {
+      "nom": "Charcuteries, fromages, cafés",
+      "description": "",
+      "badge": "",
+      "prix": ""
+    }
+  ],
+  "arancini_intro": "Spécialité de Sicile : des boulettes de riz panées, farcies de divers ingrédients.",
+  "arancini": [
+    "Bolognaise & petits pois",
+    "Jambon & mozzarella",
+    "Épinards & mozzarella",
+    "Truffe & mozzarella",
+    "Gorgonzola",
+    "’Nduja"
+  ]
+}

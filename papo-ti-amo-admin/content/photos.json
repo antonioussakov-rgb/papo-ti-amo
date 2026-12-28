@@ -1,0 +1,39 @@
+{
+  "menu": "/images/photos/menu-devanture.jpg",
+  "intro_grande": "/images/photos/devanture.jpg",
+  "intro_petite": "/images/photos/focaccia-main.jpg",
+  "box_1": "/images/photos/box-1.jpg",
+  "box_2": "/images/photos/box-2.jpg",
+  "cuisine_gauche": "/images/photos/maritozzi.jpg",
+  "cuisine_droite": "/images/photos/cannoli.jpg",
+  "maison": "/images/photos/equipe.jpg",
+  "bandeau": "/images/photos/bandeau.jpg",
+  "carte_focaccias": "/images/photos/carte-focaccia.jpg",
+  "carte_traiteur": "/images/photos/carte-dolci.jpg",
+  "galerie": [
+    {
+      "image": "/images/photos/galerie-1.jpg",
+      "description": "Focaccia italienne tenue devant le château de Fontainebleau, Papo Ti Amo"
+    },
+    {
+      "image": "/images/photos/galerie-2.jpg",
+      "description": "Pile de focacce et sandwichs italiens généreux chez Papo Ti Amo Fontainebleau"
+    },
+    {
+      "image": "/images/photos/galerie-3.jpg",
+      "description": "Focaccia à la mortadelle tenue à la main, spécialité italienne Papo Ti Amo"
+    },
+    {
+      "image": "/images/photos/galerie-4.jpg",
+      "description": "Cannoli croustillants sur plateau, pâtisserie sicilienne à Fontainebleau"
+    },
+    {
+      "image": "/images/photos/galerie-5.jpg",
+      "description": "Client dégustant une focaccia en terrasse à Fontainebleau, Papo Ti Amo"
+    },
+    {
+      "image": "/images/photos/galerie-6.jpg",
+      "description": "Plat italien garni de copeaux de fromage chez Papo Ti Amo"
+    }
+  ]
+}
